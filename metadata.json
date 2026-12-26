@@ -1,0 +1,6 @@
+{
+  "name": "Capa Automático",
+  "description": "Premium dark esports gaming macro controller by XTS FxTatico with live Shizuku status verification, local editable macro profiles, RGB lighting themes, and EN/PT-BR/ES localization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

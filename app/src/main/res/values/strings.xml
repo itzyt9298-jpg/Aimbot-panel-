@@ -1,0 +1,214 @@
+<resources>
+    <string name="app_name">Capa Automático</string>
+    <string name="brand_wordmark">CAPA AUTOMÁTICO</string>
+    <string name="brand_developer">XTS FxTatico</string>
+    <string name="brand_developer_label">Developer: XTS FxTatico</string>
+    <string name="brand_tagline">AUTOMATE YOUR GAMEPLAY.</string>
+    <string name="brand_category">Android Gaming Macro Utility</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_macros">Macros</string>
+    <string name="nav_shizuku">Shizuku</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_brand_logo">Capa Automático emblem</string>
+    <string name="cd_hero_backdrop">Tactical gaming controller surface</string>
+    <string name="cd_brand_banner">XTS FxTatico dark metallic banner</string>
+
+    <!-- Home Dashboard -->
+    <string name="status_macro_active">ACTIVE</string>
+    <string name="status_macro_inactive">INACTIVE</string>
+    <string name="status_macro_armed_local">Local Session Armed</string>
+    <string name="status_macro_armed_shizuku">Shizuku Bridge Armed</string>
+    <string name="status_macro_standby">Ready for manual start</string>
+    <string name="btn_start_macro">START MACRO</string>
+    <string name="btn_stop_macro">STOP MACRO</string>
+    <string name="label_active_profile">Active Profile</string>
+    <string name="label_no_active_profile">No profile enabled</string>
+    <string name="label_elapsed">Elapsed</string>
+    <string name="label_device_info">Device Information</string>
+    <string name="label_device_model">Device</string>
+    <string name="label_android_version">Android Version</string>
+    <string name="label_shizuku_status">Shizuku Status</string>
+    <string name="label_app_version">App Version</string>
+    <string name="label_quick_telemetry">System Telemetry</string>
+    <string name="label_enabled_count">%1$d enabled</string>
+    <string name="label_manage_profiles">Manage</string>
+    <string name="label_open_shizuku_setup">Setup</string>
+
+    <!-- Confirmation & Session Errors -->
+    <string name="confirm_start_title">Confirm Macro Activation</string>
+    <string name="confirm_start_body">You are about to arm \"%1$s\" (%2$dms delay, x%3$d cycles, %4$ds timeout). Only explicitly configured local actions are permitted. No hidden background touch injection is performed.</string>
+    <string name="confirm_btn_arm">Authorize &amp; Start</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_dismiss">Dismiss</string>
+    <string name="err_no_enabled_profile">Enable at least one macro profile in Macro Control before starting.</string>
+    <string name="err_shizuku_not_installed">Shizuku is not installed. This profile requires Shizuku authorization—install Shizuku or disable the Shizuku requirement on the profile.</string>
+    <string name="err_shizuku_stopped">Shizuku service is stopped. Start Shizuku via Wireless Debugging or ADB and refresh status.</string>
+    <string name="err_shizuku_permission">Shizuku permission has not been granted yet. Open the Shizuku tab to authorize access.</string>
+    <string name="err_shizuku_unsupported">Installed Shizuku version is older than v11 and is not supported. Update Shizuku to continue.</string>
+    <string name="err_validation_failed">Check your profile configuration values and try again.</string>
+    <string name="action_go_macros">Open Macros</string>
+    <string name="action_go_shizuku">Open Shizuku</string>
+
+    <!-- Shizuku Status Labels -->
+    <string name="shizuku_not_installed">Not Installed</string>
+    <string name="shizuku_service_stopped">Service Stopped</string>
+    <string name="shizuku_permission_required">Permission Required</string>
+    <string name="shizuku_unsupported">Unsupported (&lt;v11)</string>
+    <string name="shizuku_connected">Connected &amp; Authorized</string>
+    <string name="shizuku_perm_granted">Granted</string>
+    <string name="shizuku_perm_denied">Not Granted</string>
+    <string name="shizuku_perm_unavailable">Unavailable</string>
+
+    <!-- Macro Control Screen -->
+    <string name="macros_title">Macro Control</string>
+    <string name="macros_subtitle">Configure, authorize, and manage local timing profiles.</string>
+    <string name="macros_filter_all">All</string>
+    <string name="macros_filter_enabled">Enabled</string>
+    <string name="macros_filter_templates">Templates</string>
+    <string name="macros_btn_add">New Profile</string>
+    <string name="macros_btn_restore">Restore Templates</string>
+    <string name="macros_empty_title">No Macro Profiles</string>
+    <string name="macros_empty_body">Create your own custom profile or restore the editable starter templates from XTS FxTatico.</string>
+    <string name="macros_badge_template">TEMPLATE</string>
+    <string name="macros_badge_custom">CUSTOM</string>
+    <string name="macros_badge_shizuku">SHIZUKU</string>
+    <string name="macros_badge_local">LOCAL</string>
+    <string name="macros_state_armed">ARMED</string>
+    <string name="macros_state_ready">READY</string>
+    <string name="macros_state_blocked">NEEDS SHIZUKU</string>
+    <string name="macros_state_disabled">OFF</string>
+    <string name="macros_perm_info_title">Authorization &amp; Permission Notice</string>
+    <string name="macros_perm_info_body">Capa Automático executes only actions you explicitly configure and start. It does not simulate touches inside other apps without proper supported Android APIs and user authorization.</string>
+    <string name="macros_recent_activity">Recent Activity Log</string>
+    <string name="macros_metric_delay">Delay</string>
+    <string name="macros_metric_interval">Interval</string>
+    <string name="macros_metric_repeat">Repeat</string>
+    <string name="macros_metric_timeout">Timeout</string>
+    <string name="macros_deleted_undo">Deleted \"%1$s\"</string>
+    <string name="action_undo">Undo</string>
+    <string name="cd_edit_profile">Edit profile</string>
+    <string name="cd_duplicate_profile">Duplicate profile</string>
+    <string name="cd_delete_profile">Delete profile</string>
+
+    <!-- Categories & Triggers -->
+    <string name="cat_precision">Precision</string>
+    <string name="cat_timing">Timing</string>
+    <string name="cat_movement">Movement</string>
+    <string name="cat_custom">Custom</string>
+    <string name="trigger_manual">Manual Tap</string>
+    <string name="trigger_volume_hold">Volume Hold</string>
+    <string name="trigger_session_timer">Session Timer</string>
+
+    <!-- Profile Editor Sheet -->
+    <string name="editor_title_new">Create Macro Profile</string>
+    <string name="editor_title_edit">Edit Macro Profile</string>
+    <string name="editor_name_label">Profile Name</string>
+    <string name="editor_desc_label">Description</string>
+    <string name="editor_category_label">Category</string>
+    <string name="editor_trigger_label">Trigger Mode</string>
+    <string name="editor_delay_label">Action Delay (%1$d ms)</string>
+    <string name="editor_interval_label">Repeat Interval (%1$d ms)</string>
+    <string name="editor_repeat_label">Repeat Cycles (%1$d×)</string>
+    <string name="editor_timeout_label">Safety Timeout (%1$d s)</string>
+    <string name="editor_require_shizuku">Require Shizuku Authorization</string>
+    <string name="editor_require_shizuku_sub">Blocks activation unless real Shizuku binder permission is granted.</string>
+    <string name="editor_btn_save">Save Profile</string>
+    <string name="editor_err_name">Enter a profile name (2–40 characters).</string>
+
+    <!-- Shizuku Screen -->
+    <string name="shizuku_title">Shizuku Bridge</string>
+    <string name="shizuku_subtitle">Live service &amp; permission verification for Android 13–15.</string>
+    <string name="shizuku_connection_label">Connection Status</string>
+    <string name="shizuku_permission_label">Permission Status</string>
+    <string name="shizuku_api_mode_label">Bridge Mode</string>
+    <string name="shizuku_btn_refresh">Refresh Status</string>
+    <string name="shizuku_btn_request">Request Permission</string>
+    <string name="shizuku_btn_open">Open Shizuku</string>
+    <string name="shizuku_perm_toast_granted">Shizuku permission granted.</string>
+    <string name="shizuku_perm_toast_denied">Shizuku permission denied by user.</string>
+    <string name="shizuku_perm_toast_error">Unable to open Shizuku permission prompt.</string>
+    <string name="shizuku_not_found_toast">Shizuku manager is not installed on this device.</string>
+    <string name="shizuku_connect_guide_title">Connection Instructions (Android 13–15)</string>
+    <string name="shizuku_connect_step_1">1. Install the official Shizuku manager app from Google Play or GitHub Releases.</string>
+    <string name="shizuku_connect_step_2">2. Enable Developer Options, then turn on Wireless Debugging inside System settings.</string>
+    <string name="shizuku_connect_step_3">3. Open Shizuku, tap Pairing under Wireless Debugging, and enter the 6-digit pairing code notification.</string>
+    <string name="shizuku_connect_step_4">4. Return to Shizuku and tap Start. Once running, return here and tap Refresh Status.</string>
+    <string name="shizuku_connect_step_5">5. Tap Request Permission and choose \"Allow all the time\" or \"Allow while using app\".</string>
+    <string name="shizuku_reconnect_guide_title">Reconnection Instructions</string>
+    <string name="shizuku_reconnect_step_1">• Android stops Wireless Debugging after rebooting the device or disconnecting Wi-Fi.</string>
+    <string name="shizuku_reconnect_step_2">• Re-enable Wireless Debugging in Developer Options and press Start inside Shizuku.</string>
+    <string name="shizuku_reconnect_step_3">• If permission stays revoked, open Shizuku → Authorized applications → toggle Capa Automático back on.</string>
+    <string name="shizuku_reconnect_step_4">• Tap Refresh Status above to re-verify the live Binder handshake.</string>
+    <string name="shizuku_truth_note">Status is read directly from the Android PackageManager and Shizuku Binder API. This app never fakes a connected state.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Theme lighting, language, defaults, and privacy.</string>
+    <string name="settings_section_theme">Theme &amp; RGB Lighting</string>
+    <string name="settings_rgb_mode">Lighting Effect</string>
+    <string name="rgb_crimson_static">Crimson</string>
+    <string name="rgb_crimson_pulse">Pulse</string>
+    <string name="rgb_spectrum_wave">RGB Wave</string>
+    <string name="rgb_stealth_white">Stealth</string>
+    <string name="settings_rgb_intensity">Glow Intensity</string>
+    <string name="intensity_subtle">Subtle</string>
+    <string name="intensity_balanced">Balanced</string>
+    <string name="intensity_vivid">Vivid</string>
+    <string name="settings_rgb_speed">Effect Speed</string>
+    <string name="speed_slow">Slow</string>
+    <string name="speed_normal">Normal</string>
+    <string name="speed_fast">Fast</string>
+    <string name="settings_rgb_preview">Live Lighting Preview</string>
+
+    <string name="settings_section_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_en">English</string>
+    <string name="lang_pt">Português</string>
+    <string name="lang_es">Español</string>
+
+    <string name="settings_section_macro_defaults">Macro Defaults</string>
+    <string name="settings_default_delay">Default Delay (%1$d ms)</string>
+    <string name="settings_default_timeout">Default Safety Timeout (%1$d s)</string>
+
+    <string name="settings_section_prefs">User Preferences</string>
+    <string name="settings_haptics">Haptic Feedback</string>
+    <string name="settings_haptics_sub">Tactile tick on Start, Stop, and toggle controls.</string>
+    <string name="settings_confirm_start">Confirm Before Start</string>
+    <string name="settings_confirm_start_sub">Require explicit dialog authorization before arming.</string>
+    <string name="settings_keep_screen_on">Keep Screen On</string>
+    <string name="settings_keep_screen_on_sub">Prevent display sleep while viewing this cockpit.</string>
+
+    <string name="settings_section_maintenance">Configuration &amp; About</string>
+    <string name="settings_reset_title">Reset Configuration</string>
+    <string name="settings_reset_sub">Restore default lighting, preferences, and starter profiles.</string>
+    <string name="settings_reset_confirm_title">Reset All Settings?</string>
+    <string name="settings_reset_confirm_body">This restores theme lighting, preferences, and macro defaults to factory state. You can also keep or reset your saved macro profiles.</string>
+    <string name="settings_reset_prefs_only">Reset Prefs Only</string>
+    <string name="settings_reset_everything">Reset Everything</string>
+    <string name="settings_reset_done">Configuration reset to defaults.</string>
+    <string name="settings_about_row">About Capa Automático</string>
+    <string name="settings_about_row_sub">XTS FxTatico · Privacy Notice · Responsible Use</string>
+
+    <!-- About & Security Screen -->
+    <string name="about_title">About &amp; Security</string>
+    <string name="about_subtitle">Developer identity, privacy notice, and permissions audit.</string>
+    <string name="about_dev_label">Developer</string>
+    <string name="about_app_label">Application</string>
+    <string name="about_category_label">Category</string>
+    <string name="about_brand_label">Brand</string>
+    <string name="about_version_label">Version</string>
+    <string name="about_compat_label">Compatibility</string>
+    <string name="about_compat_value">Android 13, 14 &amp; 15 (API 24+)</string>
+    <string name="about_privacy_title">Privacy Notice</string>
+    <string name="about_privacy_body">Capa Automático collects zero personal information, sends no analytics or telemetry, and creates no user accounts. All macro profiles, activity logs, and RGB preferences stay strictly on your device in local storage.</string>
+    <string name="about_disclaimer_title">Responsible-Use Disclaimer</string>
+    <string name="about_disclaimer_body">Only configure and authorize automation actions that comply with Android platform policies and the terms of service of any software or game you use. This utility makes no fake performance, FPS boost, RAM cleaner, or optimization claims.</string>
+    <string name="about_security_title">Permissions &amp; Transparency Audit</string>
+    <string name="about_security_item_1">• VIBRATE — optional tactile button feedback only.</string>
+    <string name="about_security_item_2">• Targeted Shizuku query — detects moe.shizuku.privileged.api installation only (no QUERY_ALL_PACKAGES).</string>
+    <string name="about_security_item_3">• No storage, camera, location, contacts, overlay, or accessibility permissions requested.</string>
+    <string name="about_security_item_4">• No hidden background operations, no silent touch injection, and no dynamic code loading.</string>
+</resources>

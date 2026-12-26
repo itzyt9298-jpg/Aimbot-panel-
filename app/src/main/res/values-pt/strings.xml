@@ -1,0 +1,214 @@
+<resources>
+    <string name="app_name">Capa Automático</string>
+    <string name="brand_wordmark">CAPA AUTOMÁTICO</string>
+    <string name="brand_developer">XTS FxTatico</string>
+    <string name="brand_developer_label">Desenvolvedor: XTS FxTatico</string>
+    <string name="brand_tagline">AUTOMATIZE SUA GAMEPLAY.</string>
+    <string name="brand_category">Utilitário de Macro Gaming Android</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Início</string>
+    <string name="nav_macros">Macros</string>
+    <string name="nav_shizuku">Shizuku</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_brand_logo">Emblema Capa Automático</string>
+    <string name="cd_hero_backdrop">Superfície tática de controle gamer</string>
+    <string name="cd_brand_banner">Banner metálico escuro XTS FxTatico</string>
+
+    <!-- Home Dashboard -->
+    <string name="status_macro_active">ATIVO</string>
+    <string name="status_macro_inactive">INATIVO</string>
+    <string name="status_macro_armed_local">Sessão Local Armada</string>
+    <string name="status_macro_armed_shizuku">Ponte Shizuku Armada</string>
+    <string name="status_macro_standby">Pronto para início manual</string>
+    <string name="btn_start_macro">INICIAR MACRO</string>
+    <string name="btn_stop_macro">PARAR MACRO</string>
+    <string name="label_active_profile">Perfil Ativo</string>
+    <string name="label_no_active_profile">Nenhum perfil ativado</string>
+    <string name="label_elapsed">Tempo</string>
+    <string name="label_device_info">Informações do Dispositivo</string>
+    <string name="label_device_model">Dispositivo</string>
+    <string name="label_android_version">Versão Android</string>
+    <string name="label_shizuku_status">Status Shizuku</string>
+    <string name="label_app_version">Versão do App</string>
+    <string name="label_quick_telemetry">Telemetria do Sistema</string>
+    <string name="label_enabled_count">%1$d ativos</string>
+    <string name="label_manage_profiles">Gerenciar</string>
+    <string name="label_open_shizuku_setup">Configurar</string>
+
+    <!-- Confirmation & Session Errors -->
+    <string name="confirm_start_title">Confirmar Ativação</string>
+    <string name="confirm_start_body">Você está prestes a armar \"%1$s\" (%2$dms atraso, x%3$d ciclos, limite de %4$ds). Apenas ações locais configuradas explicitamente são permitidas. Não há injeção oculta de toques em segundo plano.</string>
+    <string name="confirm_btn_arm">Autorizar e Iniciar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_dismiss">Fechar</string>
+    <string name="err_no_enabled_profile">Ative pelo menos um perfil em Controle de Macros antes de iniciar.</string>
+    <string name="err_shizuku_not_installed">Shizuku não está instalado. Este perfil requer autorização Shizuku—instale o Shizuku ou desative o requisito no perfil.</string>
+    <string name="err_shizuku_stopped">O serviço Shizuku está parado. Inicie o Shizuku via Depuração sem fio ou ADB e atualize o status.</string>
+    <string name="err_shizuku_permission">A permissão do Shizuku ainda não foi concedida. Abra a aba Shizuku para autorizar o acesso.</string>
+    <string name="err_shizuku_unsupported">A versão instalada do Shizuku é anterior à v11 e não é suportada.</string>
+    <string name="err_validation_failed">Verifique os valores do perfil e tente novamente.</string>
+    <string name="action_go_macros">Abrir Macros</string>
+    <string name="action_go_shizuku">Abrir Shizuku</string>
+
+    <!-- Shizuku Status Labels -->
+    <string name="shizuku_not_installed">Não Instalado</string>
+    <string name="shizuku_service_stopped">Serviço Parado</string>
+    <string name="shizuku_permission_required">Permissão Necessária</string>
+    <string name="shizuku_unsupported">Não Suportado (&lt;v11)</string>
+    <string name="shizuku_connected">Conectado e Autorizado</string>
+    <string name="shizuku_perm_granted">Concedida</string>
+    <string name="shizuku_perm_denied">Não Concedida</string>
+    <string name="shizuku_perm_unavailable">Indisponível</string>
+
+    <!-- Macro Control Screen -->
+    <string name="macros_title">Controle de Macros</string>
+    <string name="macros_subtitle">Configure, autorize e gerencie perfis locais de temporização.</string>
+    <string name="macros_filter_all">Todos</string>
+    <string name="macros_filter_enabled">Ativos</string>
+    <string name="macros_filter_templates">Modelos</string>
+    <string name="macros_btn_add">Novo Perfil</string>
+    <string name="macros_btn_restore">Restaurar Modelos</string>
+    <string name="macros_empty_title">Nenhum Perfil Criado</string>
+    <string name="macros_empty_body">Crie seu perfil personalizado ou restaure os modelos editáveis da XTS FxTatico.</string>
+    <string name="macros_badge_template">MODELO</string>
+    <string name="macros_badge_custom">CUSTOM</string>
+    <string name="macros_badge_shizuku">SHIZUKU</string>
+    <string name="macros_badge_local">LOCAL</string>
+    <string name="macros_state_armed">ARMADO</string>
+    <string name="macros_state_ready">PRONTO</string>
+    <string name="macros_state_blocked">REQUER SHIZUKU</string>
+    <string name="macros_state_disabled">OFF</string>
+    <string name="macros_perm_info_title">Aviso de Autorização e Permissões</string>
+    <string name="macros_perm_info_body">O Capa Automático executa apenas ações configuradas e iniciadas pelo usuário. Não simula toques em outros apps sem APIs Android suportadas e autorização explícita.</string>
+    <string name="macros_recent_activity">Registro Recente</string>
+    <string name="macros_metric_delay">Atraso</string>
+    <string name="macros_metric_interval">Intervalo</string>
+    <string name="macros_metric_repeat">Repetições</string>
+    <string name="macros_metric_timeout">Limite</string>
+    <string name="macros_deleted_undo">\"%1$s\" removido</string>
+    <string name="action_undo">Desfazer</string>
+    <string name="cd_edit_profile">Editar perfil</string>
+    <string name="cd_duplicate_profile">Duplicar perfil</string>
+    <string name="cd_delete_profile">Excluir perfil</string>
+
+    <!-- Categories & Triggers -->
+    <string name="cat_precision">Precisão</string>
+    <string name="cat_timing">Timing</string>
+    <string name="cat_movement">Movimento</string>
+    <string name="cat_custom">Personalizado</string>
+    <string name="trigger_manual">Toque Manual</string>
+    <string name="trigger_volume_hold">Botão Volume</string>
+    <string name="trigger_session_timer">Timer de Sessão</string>
+
+    <!-- Profile Editor Sheet -->
+    <string name="editor_title_new">Criar Perfil de Macro</string>
+    <string name="editor_title_edit">Editar Perfil de Macro</string>
+    <string name="editor_name_label">Nome do Perfil</string>
+    <string name="editor_desc_label">Descrição</string>
+    <string name="editor_category_label">Categoria</string>
+    <string name="editor_trigger_label">Modo de Acionamento</string>
+    <string name="editor_delay_label">Atraso Inicial (%1$d ms)</string>
+    <string name="editor_interval_label">Intervalo (%1$d ms)</string>
+    <string name="editor_repeat_label">Repetições (%1$d×)</string>
+    <string name="editor_timeout_label">Limite de Segurança (%1$d s)</string>
+    <string name="editor_require_shizuku">Exigir Autorização Shizuku</string>
+    <string name="editor_require_shizuku_sub">Bloqueia a ativação sem permissão real do serviço Shizuku.</string>
+    <string name="editor_btn_save">Salvar Perfil</string>
+    <string name="editor_err_name">Digite um nome de 2 a 40 caracteres.</string>
+
+    <!-- Shizuku Screen -->
+    <string name="shizuku_title">Ponte Shizuku</string>
+    <string name="shizuku_subtitle">Verificação real de serviço e permissão no Android 13–15.</string>
+    <string name="shizuku_connection_label">Status da Conexão</string>
+    <string name="shizuku_permission_label">Status da Permissão</string>
+    <string name="shizuku_api_mode_label">Modo da Ponte</string>
+    <string name="shizuku_btn_refresh">Atualizar Status</string>
+    <string name="shizuku_btn_request">Solicitar Permissão</string>
+    <string name="shizuku_btn_open">Abrir Shizuku</string>
+    <string name="shizuku_perm_toast_granted">Permissão Shizuku concedida.</string>
+    <string name="shizuku_perm_toast_denied">Permissão Shizuku negada.</string>
+    <string name="shizuku_perm_toast_error">Não foi possível abrir o pedido do Shizuku.</string>
+    <string name="shizuku_not_found_toast">O app Shizuku não está instalado neste dispositivo.</string>
+    <string name="shizuku_connect_guide_title">Instruções de Conexão (Android 13–15)</string>
+    <string name="shizuku_connect_step_1">1. Instale o app oficial Shizuku pela Google Play ou GitHub Releases.</string>
+    <string name="shizuku_connect_step_2">2. Ative as Opções do Desenvolvedor e ligue a Depuração sem fio.</string>
+    <string name="shizuku_connect_step_3">3. Abra o Shizuku, toque em Pareamento e insira o código de 6 dígitos na notificação.</string>
+    <string name="shizuku_connect_step_4">4. Volte ao Shizuku e toque em Iniciar. Em seguida retorne aqui e atualize o status.</string>
+    <string name="shizuku_connect_step_5">5. Toque em Solicitar Permissão e autorize o acesso.</string>
+    <string name="shizuku_reconnect_guide_title">Instruções de Reconexão</string>
+    <string name="shizuku_reconnect_step_1">• O Android desativa a Depuração sem fio após reiniciar ou perder o Wi-Fi.</string>
+    <string name="shizuku_reconnect_step_2">• Reative a Depuração sem fio e clique em Iniciar no Shizuku.</string>
+    <string name="shizuku_reconnect_step_3">• Se necessário, abra Shizuku → Apps autorizados → ative Capa Automático.</string>
+    <string name="shizuku_reconnect_step_4">• Toque em Atualizar Status acima para verificar novamente.</string>
+    <string name="shizuku_truth_note">O status é consultado diretamente no PackageManager e Binder API do Shizuku. O app nunca simula conexão.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Configurações</string>
+    <string name="settings_subtitle">Iluminação RGB, idioma, padrões e privacidade.</string>
+    <string name="settings_section_theme">Tema e Iluminação RGB</string>
+    <string name="settings_rgb_mode">Efeito de Luz</string>
+    <string name="rgb_crimson_static">Crimson</string>
+    <string name="rgb_crimson_pulse">Pulso</string>
+    <string name="rgb_spectrum_wave">Onda RGB</string>
+    <string name="rgb_stealth_white">Stealth</string>
+    <string name="settings_rgb_intensity">Intensidade do Brilho</string>
+    <string name="intensity_subtle">Sutil</string>
+    <string name="intensity_balanced">Média</string>
+    <string name="intensity_vivid">Intensa</string>
+    <string name="settings_rgb_speed">Velocidade do Efeito</string>
+    <string name="speed_slow">Lenta</string>
+    <string name="speed_normal">Normal</string>
+    <string name="speed_fast">Rápida</string>
+    <string name="settings_rgb_preview">Prévia de Iluminação</string>
+
+    <string name="settings_section_language">Idioma</string>
+    <string name="lang_system">Sistema</string>
+    <string name="lang_en">English</string>
+    <string name="lang_pt">Português</string>
+    <string name="lang_es">Español</string>
+
+    <string name="settings_section_macro_defaults">Padrões de Macro</string>
+    <string name="settings_default_delay">Atraso Padrão (%1$d ms)</string>
+    <string name="settings_default_timeout">Limite Padrão (%1$d s)</string>
+
+    <string name="settings_section_prefs">Preferências</string>
+    <string name="settings_haptics">Resposta Tátil</string>
+    <string name="settings_haptics_sub">Vibração leve nos botões e controles principais.</string>
+    <string name="settings_confirm_start">Confirmar Antes de Iniciar</string>
+    <string name="settings_confirm_start_sub">Exibir diálogo de autorização antes de armar.</string>
+    <string name="settings_keep_screen_on">Manter Tela Ligada</string>
+    <string name="settings_keep_screen_on_sub">Evitar suspensão enquanto o painel estiver aberto.</string>
+
+    <string name="settings_section_maintenance">Configuração e Sobre</string>
+    <string name="settings_reset_title">Redefinir Configuração</string>
+    <string name="settings_reset_sub">Restaurar luzes, preferências e modelos padrão.</string>
+    <string name="settings_reset_confirm_title">Redefinir Configurações?</string>
+    <string name="settings_reset_confirm_body">Isso restaura a iluminação RGB, preferências e padrões de macro. Escolha se deseja manter ou redefinir seus perfis salvos.</string>
+    <string name="settings_reset_prefs_only">Só Preferências</string>
+    <string name="settings_reset_everything">Redefinir Tudo</string>
+    <string name="settings_reset_done">Configuração redefinida com sucesso.</string>
+    <string name="settings_about_row">Sobre o Capa Automático</string>
+    <string name="settings_about_row_sub">XTS FxTatico · Privacidade · Uso Responsável</string>
+
+    <!-- About & Security Screen -->
+    <string name="about_title">Sobre e Segurança</string>
+    <string name="about_subtitle">Desenvolvedor, aviso de privacidade e auditoria de permissões.</string>
+    <string name="about_dev_label">Desenvolvedor</string>
+    <string name="about_app_label">Aplicativo</string>
+    <string name="about_category_label">Categoria</string>
+    <string name="about_brand_label">Marca</string>
+    <string name="about_version_label">Versão</string>
+    <string name="about_compat_label">Compatibilidade</string>
+    <string name="about_compat_value">Android 13, 14 e 15 (API 24+)</string>
+    <string name="about_privacy_title">Aviso de Privacidade</string>
+    <string name="about_privacy_body">O Capa Automático não coleta dados pessoais, não envia telemetria e não exige conta. Todos os perfis, registros e preferências RGB ficam exclusivamente no armazenamento local do dispositivo.</string>
+    <string name="about_disclaimer_title">Aviso de Uso Responsável</string>
+    <string name="about_disclaimer_body">Configure e autorize apenas ações que cumpram as políticas do Android e os termos dos jogos ou apps utilizados. Este utilitário não faz promessas falsas de FPS, limpeza de RAM ou otimização.</string>
+    <string name="about_security_title">Auditoria de Permissões e Transparência</string>
+    <string name="about_security_item_1">• VIBRATE — feedback tátil opcional nos botões.</string>
+    <string name="about_security_item_2">• Consulta direta ao pacote Shizuku (sem QUERY_ALL_PACKAGES).</string>
+    <string name="about_security_item_3">• Nenhuma permissão de armazenamento, câmera, local, overlay ou acessibilidade.</string>
+    <string name="about_security_item_4">• Sem operações ocultas em segundo plano ou carregamento dinâmico de código.</string>
+</resources>
